@@ -1,1 +1,1 @@
-Welcome to the ProjetWEB-DB-LJACorp wiki!
+Bienvenue sur le wiki du Projet WEB-DB de LJACorp.
