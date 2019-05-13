@@ -18,7 +18,7 @@ Un sprint est terminé une fois que :
 - L’architecture MVC ainsi que les contraintes de sécurité sont respectées
 - La conception est publiée sur le wiki du groupe et contient
   - Les maquettes graphiques
-  - Les diagrammes de séquences et de flux avec des textes explicatifs
+  - Les diagrammes de séquences et de flux avec des textes explicatifs [ici](https://github.com/Havachi/ProjetWEB-DB-LJACorp/wiki/Diagrammes#les-diagrammes)
     - Entête avec
       - Nom du projet
       - Titre du diagramme (diagramme de flux pour le login, etc)
