@@ -19,5 +19,16 @@ Un sprint est terminé une fois que :
 - La conception est publiée sur le wiki du groupe et contient
   - Les maquettes graphiques
   - Les diagrammes de séquences et de flux avec des textes explicatifs
+    - Entête avec
+      - Nom du projet
+      - Titre du diagramme (diagramme de flux pour le login, etc)
+      - Version
+      - Auteur (nom groupe)
+    - Diagramme de séquence
+      - Les 3 composants soient mentionné (vue, contrôleur, modèle)
+      - Noms des fonctions -> Nom de fonctions et les paramètres = Liens entre les composants
+      - Formalisme et syntaxe du diagramme de séquence: se référer à la doc fournie.
+    - Diagramme de flux
+      - Événement de début et événement de fin clairement identifiés (rond)
 - Chaque membre du groupe a produit du contenu fonctionnel (code ou déploiement)
 - Le contenu du “sprint rétrospective” est disponible sur le Wiki (points positifs et améliorations)
