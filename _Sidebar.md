@@ -2,6 +2,6 @@
 ***
 Validation de sprint:
 
-[[:chart: Nos diagrammes|Diagrammes]]
+[[:bar_chart: Nos diagrammes|Diagrammes]]
 
 [[:hourglass: Nos rétrospectives|Sprints-Rétrospective]]
