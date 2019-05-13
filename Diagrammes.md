@@ -2,7 +2,7 @@ Cette page regroupe les différents diagrammes produits durant ce projet.
 ## Les diagrammes
 ### Sprint 2
 Pour le sprint 2 nous avons fait deux diagrammes pour représenter le fonctionnement du panier, un diagramme du flux et un diagramme de séquence.
-* Diagramme de flux du panier simple (v0.9) :
+* Diagramme de flux du panier simple, 13.05.2019 (v0.9):
 les photos représentent respectivement index.php, controller.php, snowsManager.php, dbConnector.php
 ![diagramme_de_flux_du_panier_simple-index](https://i.imgur.com/vEuWu9J.jpg)
 ***
@@ -11,8 +11,8 @@ les photos représentent respectivement index.php, controller.php, snowsManager.
 ![diagramme_de_flux_du_panier_simple-](https://i.imgur.com/23pyweu.jpg)
 ***
 ![diagramme_de_flux_du_panier_simple-](https://i.imgur.com/7DIuyVh.jpg)
-* Diagramme de séquence du panier simple :
-![diagramme_de_séquence_du_panier_simple](https://i.imgur.com/B3bUSSE.png)
+* Diagramme de séquence du panier simple, 13.05.2019 (v1.0):
+![diagramme_de_séquence_du_panier_simple](https://i.imgur.com/ikdzV58.png)
 
 ## Comment définir les diagrammes
 Voici une série de liens qui définissent les différents types de diagrammes et comment les faire correctement :
