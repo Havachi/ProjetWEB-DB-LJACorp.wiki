@@ -31,4 +31,4 @@ Un sprint est terminé une fois que :
     - Diagramme de flux
       - Événement de début et événement de fin clairement identifiés (rond)
 - Chaque membre du groupe a produit du contenu fonctionnel (code ou déploiement)
-- Le contenu du “sprint rétrospective” est disponible sur le Wiki (points positifs et améliorations)
+- Le sprint rétrospective est disponible pour le sprint terminé (points positifs et améliorations): [Nos rétrospectives](https://github.com/Havachi/ProjetWEB-DB-LJACorp/wiki/Sprints-R%C3%A9trospective#nos-r%C3%A9trospectives)
