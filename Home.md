@@ -18,7 +18,7 @@ Un sprint est terminé une fois que :
 - L’architecture MVC ainsi que les contraintes de sécurité sont respectées
 - La conception est publiée sur le wiki du groupe et contient
   - Les maquettes graphiques
-  - Les diagrammes de séquences et de flux avec des textes explicatifs [ici](https://github.com/Havachi/ProjetWEB-DB-LJACorp/wiki/Diagrammes#les-diagrammes)
+  - Les diagrammes de séquences et de flux avec des textes explicatifs
     - Entête avec
       - Nom du projet
       - Titre du diagramme (diagramme de flux pour le login, etc)
@@ -31,4 +31,4 @@ Un sprint est terminé une fois que :
     - Diagramme de flux
       - Événement de début et événement de fin clairement identifiés (rond)
 - Chaque membre du groupe a produit du contenu fonctionnel (code ou déploiement)
-- Le sprint rétrospective est disponible pour le sprint terminé (points positifs et améliorations): [Nos rétrospectives](https://github.com/Havachi/ProjetWEB-DB-LJACorp/wiki/Sprints-R%C3%A9trospective#nos-r%C3%A9trospectives)
+- Le sprint rétrospective est disponible pour le sprint terminé (points positifs et améliorations)
