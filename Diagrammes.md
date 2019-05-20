@@ -13,6 +13,7 @@ les photos représentent respectivement index.php, controller.php, snowsManager.
 ![diagramme_de_flux_du_panier_simple-](https://i.imgur.com/7DIuyVh.jpg)
 * Diagramme de séquence du panier simple, 13.05.2019 (v1.0):
 ![diagramme_de_séquence_du_panier_simple](https://i.imgur.com/ikdzV58.png)
+### Sprint 3
 
 ## Comment définir les diagrammes
 Voici une série de liens qui définissent les différents types de diagrammes et comment les faire correctement :
