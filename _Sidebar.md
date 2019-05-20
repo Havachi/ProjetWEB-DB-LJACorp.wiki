@@ -4,5 +4,5 @@
 Validation de sprint:  
 [[:bar_chart: Nos diagrammes|Diagrammes#les-diagrammes]]  
 [[:computer: Nos maquettes graphiques|Maquettes-graphiques]]  
-[[:hourglass: Nos rétrospectives|Sprints-Rétrospective#nos-rétrospectives]]
+[[🤔 Nos rétrospectives|Sprints-Rétrospective#nos-rétrospectives]]
 
