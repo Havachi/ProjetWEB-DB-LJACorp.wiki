@@ -10,10 +10,12 @@ Cette page regroupe les différentes maquettes graphiques produites durant ce pr
 ![zoning-sprint-3](https://i.imgur.com/nIuGWLA.png)
 ### Wireframes
 * Home  
-Pas logué, 20.05.2019  
-![wireframe-home_not-logged](https://i.imgur.com/lhexyj4.png)  
-Logué, pas de panier, pas de location  
-Logué, un panier, pas de location  
+Pas logué - 20.05.2019  
+![wireframe-home_nologged](https://i.imgur.com/wmd1DAx.png)  
+Logué, pas de panier, pas de location - 20.05.2019  
+![wireframe-home_logged-nocart-noleasing](https://i.imgur.com/S8QGNLD.png)  
+Logué, un panier, pas de location - 20.05.2019  
+![wireframe-home_logged-cart-noleasing](https://i.imgur.com/4hRwOdy.png)  
 Logué, un panier, une location  
 Logué, pas de panier, une location  
 * Register  
