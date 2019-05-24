@@ -17,21 +17,34 @@ Logué, pas de panier, pas de location - 20.05.2019
 Logué, un panier, pas de location - 20.05.2019  
 ![wireframe-home_logged-cart-noleasing](https://i.imgur.com/4hRwOdy.png)  
 Logué, un panier, une location  
+![wireframe-home_logged-cart-leasing](https://i.imgur.com/whUQIOp.png)  
 Logué, pas de panier, une location  
+![wireframe-home_logged-nocart-leasing](https://i.imgur.com/90cJyf3.png)  
 * Register  
+![wireframe-register]()  
 * Login  
+![wireframe-login]()  
 * Snows  
 Pas logué  
+![wireframe-snows_nologged]()  
 Logué, pas de panier, pas de location  
+![wireframe-snows_logged-nocart-noleasing]()  
 Logué, un panier, pas de location  
+![wireframe-snows_logged-cart-noleasing]()  
 Logué, un panier, une location  
+![wireframe-snows_logged-cart-leasing]()  
 Logué, pas de panier, une location  
+![wireframe-snows_logged-nocart-leasing]()  
 * Panier  
 Pas de location  
+![wireframe-cart_noleasing]()  
 Une location  
+![wireframe-cart_leasing]()  
 * Locations  
 Pas de panier  
+![wireframe-leasing_nocart]()  
 Un panier  
+![wireframe-leasing_cart]()  
 ## Sprint 4
 ### Zoning
 ### Wireframes
