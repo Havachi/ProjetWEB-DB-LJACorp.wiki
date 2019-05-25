@@ -4,6 +4,8 @@ Cette page regroupe les différentes maquettes graphiques produites durant ce pr
 17.05.2019  
 ![zoning-sprint-2](https://i.imgur.com/0OcSsuZ.png)
 ### Wireframes
+-
+
 ## Sprint 3
 ### Zoning
 20.05.2019  
@@ -14,14 +16,14 @@ Pas logué - 20.05.2019
 ![wireframe-home_nologged](https://i.imgur.com/wmd1DAx.png)  
 Logué, pas de panier, pas de location - 20.05.2019  
 ![wireframe-home_logged-nocart-noleasing](https://i.imgur.com/S8QGNLD.png)  
-Logué, un panier, pas de location - 20.05.2019  
+Logué, un panier, pas de location - 24.05.2019  
 ![wireframe-home_logged-cart-noleasing](https://i.imgur.com/4hRwOdy.png)  
-Logué, un panier, une location  
+Logué, un panier, une location - 24.05.2019  
 ![wireframe-home_logged-cart-leasing](https://i.imgur.com/whUQIOp.png)  
-Logué, pas de panier, une location  
+Logué, pas de panier, une location - 24.05.2019  
 ![wireframe-home_logged-nocart-leasing](https://i.imgur.com/90cJyf3.png)  
-* Register  
-![wireframe-register]()  
+* Register - 25.05.2019  
+![wireframe-register](https://i.imgur.com/RrH7aP0.png)  
 * Login  
 ![wireframe-login]()  
 * Snows  
@@ -45,6 +47,7 @@ Pas de panier
 ![wireframe-leasing_nocart]()  
 Un panier  
 ![wireframe-leasing_cart]()  
+
 ## Sprint 4
 ### Zoning
 ### Wireframes
