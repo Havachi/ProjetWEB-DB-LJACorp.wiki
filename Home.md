@@ -1,3 +1,5 @@
+<img src="https://github.com/Havachi/ProjetWEB-DB-LJACorp/blob/Sprint_3/Docu/assets/logo.png">
+
 ### Bienvenue sur le wiki du Projet WEB-DB de LJACorp.
 Ce projet est fait au sein du CPNV. Il regroupe une team de trois développeur, Louis Richard (Contrôleur, déploiement, version), Alessandro rossi (Modèle) et Jonas Hautier (IHM, écriture des tests). Le projet est découpé en 4 sprint :
 - Warm-up Sprint (1 sem)
@@ -10,6 +12,8 @@ Poursuivre le développement de l'e-commerce "Snows" débuté lors du Module 151
 Entraîner la compétence de travail collaboratif dans le cadre d'un projet de développement.
 Approfondir les connaissances en développement web (Php, CSS, HTML, SQL).
 Sensibiliser les développeurs à la réalisation d'un projet proche des consignes du TPI.
+
+<img src="https://github.com/Havachi/ProjetWEB-DB-LJACorp/blob/Sprint_3/Docu/assets/slider.jpg">
 
 ## Validation du sprint
 Un sprint est terminé une fois que :
