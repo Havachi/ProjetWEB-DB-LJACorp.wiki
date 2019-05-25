@@ -4,7 +4,7 @@
 Ce projet est fait au sein du CPNV. Il regroupe une team de trois développeur, Louis Richard (Contrôleur, déploiement, version), Alessandro rossi (Modèle) et Jonas Hautier (IHM, écriture des tests). Le projet est découpé en 4 sprint :
 - Warm-up Sprint (1 sem)
 - Panier (2 sem)
-- Processus de location
+- Processus de location (1 sem)
 - Vendeur Gestion stock
 
 ## Intentions du projet
