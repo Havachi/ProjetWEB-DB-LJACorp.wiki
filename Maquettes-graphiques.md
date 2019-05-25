@@ -9,7 +9,7 @@ Cette page regroupe les différentes maquettes graphiques produites durant ce pr
 ## Sprint 3
 ### Zoning
 Zoning (v1.1) - 25.05.2019  
-![zoning-sprint-3](https://i.imgur.com/nIuGWLA.png)  
+![zoning-sprint-3](https://i.imgur.com/K8lMMGr.png)  
 [[voir les anciennes versions|Maquettes-graphiques#archives]]  
 ### Wireframes
 * Home  
