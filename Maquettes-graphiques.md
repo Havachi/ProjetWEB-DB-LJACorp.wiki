@@ -4,12 +4,13 @@ Cette page regroupe les différentes maquettes graphiques produites durant ce pr
 17.05.2019  
 ![zoning-sprint-2](https://i.imgur.com/0OcSsuZ.png)
 ### Wireframes
--
+\-
 
 ## Sprint 3
 ### Zoning
-20.05.2019  
-![zoning-sprint-3](https://i.imgur.com/nIuGWLA.png)
+Zoning (v1.1) - 25.05.2019  
+![zoning-sprint-3](https://i.imgur.com/nIuGWLA.png)  
+[[voir les anciennes versions|Maquettes-graphiques#archives]]  
 ### Wireframes
 * Home  
 Pas logué - 20.05.2019  
@@ -51,3 +52,11 @@ Un panier
 ## Sprint 4
 ### Zoning
 ### Wireframes
+
+## Archives
+### Zonings
+* Sprint 3
+  * Zoning (v1) - 20.05.2019  
+    Modification du header au niveau de la navbar, [lien de l'image](https://i.imgur.com/nIuGWLA.png)
+### Wireframes
+*
