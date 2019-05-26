@@ -25,8 +25,9 @@ Logué, pas de panier, une location - 24.05.2019
 ![wireframe-home_logged-nocart-leasing](https://i.imgur.com/90cJyf3.png)  
 * Register - 25.05.2019  
 ![wireframe-register](https://i.imgur.com/RrH7aP0.png)  
-* Login - 25.05.2019  
-![wireframe-login](https://i.imgur.com/hLfG1J0.png)  
+* Login (v1.1) - 26.05.2019  
+![wireframe-login](https://i.imgur.com/yuGKxXq.png)  
+[[voir les anciennes versions|Maquettes-graphiques#archives]] 
 * Snows  
 Pas logué  
 ![wireframe-snows_nologged]()  
@@ -59,4 +60,6 @@ Un panier
   * Zoning (v1) - 20.05.2019  
     Modification du header au niveau de la navbar, [lien de l'image](https://i.imgur.com/nIuGWLA.png)
 ### Wireframes
-*
+* Sprint 3
+  * Login (v1) - 25.05.2019  
+    Le texte sous le bouton était le même que celui du register [lien de l'image](https://i.imgur.com/hLfG1J0.png)  
