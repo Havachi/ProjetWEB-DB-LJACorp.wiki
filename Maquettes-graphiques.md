@@ -10,7 +10,7 @@ Cette page regroupe les différentes maquettes graphiques produites durant ce pr
 ### Zoning
 Zoning (v1.1) - 25.05.2019  
 ![zoning-sprint-3](https://i.imgur.com/K8lMMGr.png)  
-[[voir les anciennes versions|Maquettes-graphiques#archives]]  
+[[voir les anciennes versions|Maquettes-graphiques#zonings]]  
 ### Wireframes
 * Home  
 Pas logué - 20.05.2019  
@@ -27,7 +27,7 @@ Logué, pas de panier, une location - 24.05.2019
 ![wireframe-register](https://i.imgur.com/RrH7aP0.png)  
 * Login (v1.1) - 26.05.2019  
 ![wireframe-login](https://i.imgur.com/yuGKxXq.png)  
-[[voir les anciennes versions|Maquettes-graphiques#archives]] 
+[[voir les anciennes versions|Maquettes-graphiques#wireframes-3]] 
 * Snows  
 Pas logué  
 ![wireframe-snows_nologged]()  
