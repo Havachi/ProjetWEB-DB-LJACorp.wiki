@@ -30,25 +30,25 @@ Logué, pas de panier, une location - 24.05.2019
 [[voir les anciennes versions|Maquettes-graphiques#wireframes-3]] 
 * Snows  
 Pas logué  
-![wireframe-snows_nologged]()  
+\-  
 Logué, pas de panier, pas de location  
-![wireframe-snows_logged-nocart-noleasing]()  
+\-  
 Logué, un panier, pas de location  
-![wireframe-snows_logged-cart-noleasing]()  
+\-  
 Logué, un panier, une location  
-![wireframe-snows_logged-cart-leasing]()  
+\-  
 Logué, pas de panier, une location  
-![wireframe-snows_logged-nocart-leasing]()  
+\-  
 * Panier  
-Pas de location  
-![wireframe-cart_noleasing]()  
-Une location  
-![wireframe-cart_leasing]()  
+Pas de location - 29.05.2019  
+![wireframe-cart_noleasing](https://i.imgur.com/CSei21G.png)  
+Une location - 29.05.2019  
+![wireframe-cart_leasing](https://i.imgur.com/5t2NoY4.png)  
 * Locations  
 Pas de panier  
-![wireframe-leasing_nocart]()  
+\-  
 Un panier  
-![wireframe-leasing_cart]()  
+\-  
 
 ## Sprint 4
 ### Zoning
