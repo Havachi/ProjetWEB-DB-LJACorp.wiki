@@ -40,10 +40,12 @@ Logué, un panier, une location
 Logué, pas de panier, une location  
 \-  
 * Panier  
-Pas de location - 29.05.2019  
-![wireframe-cart_noleasing](https://i.imgur.com/CSei21G.png)  
-Une location - 29.05.2019  
-![wireframe-cart_leasing](https://i.imgur.com/5t2NoY4.png)  
+Pas de location (v1.1) - 03.06.2019  
+![wireframe-cart_noleasing](https://i.imgur.com/1P85eKM.png)  
+[[voir les anciennes versions|Maquettes-graphiques#wireframes-3]]  
+Une location (v1.1) - 03.06.2019  
+![wireframe-cart_leasing](https://i.imgur.com/KIjXMK8.png)  
+[[voir les anciennes versions|Maquettes-graphiques#wireframes-3]]  
 * Locations  
 Pas de panier  
 \-  
@@ -63,3 +65,7 @@ Un panier
 * Sprint 3
   * Login (v1) - 25.05.2019  
     Le texte sous le bouton était le même que celui du register [lien de l'image](https://i.imgur.com/hLfG1J0.png)  
+  * Panier (v1) - 29.05.2019 - Pas de location  
+    Le texte au dessus du panier était le même que celui du login [lien de l'image](https://i.imgur.com/CSei21G.png)  
+  * Panier (v1) - 29.05.2019 - Une location  
+    Le texte au dessus du panier était le même que celui du login [lien de l'image](https://i.imgur.com/5t2NoY4.png)  
