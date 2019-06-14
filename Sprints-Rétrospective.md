@@ -10,9 +10,9 @@ Un autre problème `majeur` est le fait que nous ne nous sommes pas (suffisammen
 **Ce qui a bien marché :**  
 Nous avons pu prendre en main GitHub et IceScrum pour être prêt au second sprint.  
 **Les améliorations à mettre en place :**
-* Faire attention de travailler sur la bonne branche pour ne pas écraser le travail des autres.  
-* Directement se lancer dans le projet pour ne pas accumuler de retard.  
-* Bien documenter notre travail, chacun s'occupe de ses parties.  
+* Faire attention de travailler sur la bonne branche pour ne pas écraser le travail des autres.
+* Directement se lancer dans le projet pour ne pas accumuler de retard.
+* Bien documenter notre travail, chacun s'occupe de ses parties.
 * Suivre les points évalués pour savoir ce que nous devons faire en priorité puis peaufiner **uniquement** quand il ne reste plus rien.
 
 ### Sprint 2
@@ -27,6 +27,10 @@ Au niveau du développeur (dev) Vue, il faut faire attention à mettre les prior
 Pour la partie livrable, le code n'était pas totalement fonctionnel. Aussi, le dev Controller n'ayant pas pu livrer, les devs Model et Vue l'ont fait et cela s'est mal passé. Si l'on voulait accéder au site, il fallait d'abord choisir le dossier code… Aussi, la base de données n'était pas à jour sur le site.  
 **Ce qui a bien marché :**  
 **Les améliorations à mettre en place :**  
+* Ne plus laisser de tâches en `in progress`
+* Ne plus trainer dans les storys
+* Faire **tout** ce qu'on a à faire
+* Préparer les livrables **à l'avance**
 
 ### Sprint 4
 **Ce qui n'a pas bien marché :**  
